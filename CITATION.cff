@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "Please cite this software and the corresponding BHF manuscript when published."
 title: "BHF Toolkit: Budgeted Horizon-Capacity Fragility"
-version: "0.6.0"
+version: "0.7.0"
 type: software
 authors:
   - family-names: Malkawi
@@ -10,4 +10,4 @@ authors:
 repository-code: "https://github.com/shaikhamalkawi-ux/budgeted-horizon-fragility"
 url: "https://shaikhamalkawi-ux.github.io/budgeted-horizon-fragility/"
 license: CC0-1.0
-abstract: "Exact conditional schedule-field fragility analysis for positive decimal capacities and integer declared years."
+abstract: "Exact conditional schedule-field fragility analysis for positive decimal capacities and integer declared years, monthly calendar precision and partial-date certificates."

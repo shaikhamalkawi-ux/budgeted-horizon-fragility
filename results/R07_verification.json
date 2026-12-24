@@ -1,0 +1,27 @@
+{
+  "completion_instances": 48,
+  "enumerated_completions": 1594,
+  "subset_witnesses": 39956,
+  "exact_extreme_budget_checks": 1604,
+  "membership_flag_checks": 428,
+  "coarse_equivalence_checks": 802,
+  "legacy_field_checks": 12129,
+  "source_rows": {
+    "dec24": 1905,
+    "jun25": 1996,
+    "dec25": 1946
+  },
+  "matched_rows": {
+    "dec24_jun25": 1200,
+    "jun25_dec25": 1363,
+    "dec24_dec25": 933
+  },
+  "empirical_nesting_checks": 1988280,
+  "empirical_coarse_checks": 198828,
+  "inverse_identity_checks": 1080,
+  "empirical_membership_nesting_checks": 132524,
+  "empirical_cases": 30,
+  "metric_rows": 120,
+  "membership_cases": 29,
+  "chronological_containment_checks": 15
+}

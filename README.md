@@ -22,3 +22,14 @@ The R06 set-level extension computes exact residual loss after a specified set o
 
 ## Citation, licenses and scope
 See CITATION.cff for original software attribution, CC0-1.0 (only original software and synthetic examples). No software DOI is claimed. Data rights and citation instructions are separate in data/README.md. Third-party original XLSX workbooks are not republished; source provenance is retained. The conference manuscript remains an author-review candidate, not submitted/published. This repository does not claim that a mathematical no-crossing constraint causes physical delivery.
+
+## R07 — calendar precision
+The new EIA-860M study tests the calendar-coarsening theorem directly on three historical Planned inventories (5,847 snapshot-row occurrences). No future matching is required for the main snapshot profiles. See [EIA evidence explorer and local CSV calendar calculator](https://shaikhamalkawi-ux.github.io/budgeted-horizon-fragility/calendar.html).
+```sh
+python experiment_r07.py --data data
+python plot_r07.py
+node docs/test-calendar.js
+# Optional: independently extract factual projections from hash-matched raw EIA XLSX files:
+python build_eia_projections.py --raw /path/to/archives
+```
+The nine envelopes, critical thresholds, all/some-completion flags and observed-budget containment are in results/R07_*. The normalized budget is record-years per incumbent; computation uses integer record-months. Unknown months are independently completed; month histograms constrain permutations within years or year/technology. All/some membership uses an absolute target attainable in every completion. No prospective or physical-delay claim is made.

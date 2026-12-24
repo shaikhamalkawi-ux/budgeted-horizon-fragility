@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+toolkit/demo_results/
+figures/
+/results/*
+!/results/input_sha256.json

@@ -1,0 +1,5 @@
+release,view,view_rows,excluded_status,active_status,excluded_identity,excluded_capacity,positive_capacity,excluded_date,eligible
+2025,capture,672,99,573,1,135,437,100,337
+2025,storage,455,65,390,4,101,285,84,201
+2026,capture,745,139,606,0,131,475,136,339
+2026,storage,500,79,421,0,110,311,97,214

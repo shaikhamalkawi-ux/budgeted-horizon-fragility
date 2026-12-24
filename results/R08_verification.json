@@ -1,0 +1,50 @@
+{
+  "enumerated_group_choices": 2500,
+  "refinement_checks": 11002,
+  "synthetic_instances": 150,
+  "brute_budget_equalities": 5501,
+  "sandwich_checks": 11002,
+  "singleton_equalities": 5501,
+  "empirical_sandwich_checks": 262050,
+  "inverse_area_checks": 240,
+  "ccus_inverse_checks": 200,
+  "R07_regression_fields": 300,
+  "R03_regression_fields": 120,
+  "grouped_metric_rows": 120,
+  "grouped_cases": 30,
+  "ccus_metric_rows": 200,
+  "ccus_cases": 50,
+  "GEM_admission": {
+    "raw_sha256": "99f44fd162faff436cbc7c1edf7a8a486c4e32746a9786778362ca4688d39959",
+    "projection_sha256": "8a0dc23e6f30ccaff7476c7bbccfcd64cdd987a96821895ddf919f72ac59e9fa",
+    "filter_counts": {
+      "raw_utility_rows": 103940,
+      "active_development": 18651,
+      "excluded_date_missing_or_outside_2026_2100": 2491,
+      "excluded_non_MWac": 14838,
+      "excluded_non_PV": 211,
+      "excluded_TZ_marker": 1,
+      "excluded_duplicate_phase_rows": 0,
+      "selected": 1110,
+      "selected_locations": 1052,
+      "selected_countries": 38
+    },
+    "status_counts": {
+      "announced": 255,
+      "construction": 231,
+      "pre-construction": 624
+    }
+  },
+  "CCUS_sources": [
+    {
+      "release": 2025,
+      "rows": 1017,
+      "sha256": "21b4f7577c83f43c30c49fffef8f37c47be04e3155cc8e79f8396c39ee306e02"
+    },
+    {
+      "release": 2026,
+      "rows": 1110,
+      "sha256": "36254c24c62761c78359a6dedaa4bb71af10768baa9e0323cfef96746a95b039"
+    }
+  ]
+}

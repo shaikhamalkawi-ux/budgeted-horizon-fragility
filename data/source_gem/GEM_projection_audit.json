@@ -1,0 +1,21 @@
+{
+  "raw_sha256": "99f44fd162faff436cbc7c1edf7a8a486c4e32746a9786778362ca4688d39959",
+  "projection_sha256": "8a0dc23e6f30ccaff7476c7bbccfcd64cdd987a96821895ddf919f72ac59e9fa",
+  "filter_counts": {
+    "raw_utility_rows": 103940,
+    "active_development": 18651,
+    "excluded_date_missing_or_outside_2026_2100": 2491,
+    "excluded_non_MWac": 14838,
+    "excluded_non_PV": 211,
+    "excluded_TZ_marker": 1,
+    "excluded_duplicate_phase_rows": 0,
+    "selected": 1110,
+    "selected_locations": 1052,
+    "selected_countries": 38
+  },
+  "status_counts": {
+    "announced": 255,
+    "construction": 231,
+    "pre-construction": 624
+  }
+}

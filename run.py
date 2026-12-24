@@ -1,6 +1,6 @@
 """New experiments: budgeted reported-schedule revision envelopes.
 Usage: python run.py --data /path/to/extracted/Gases_Supplementary_Data.zip
-No raw external workbooks are redistributed. Outputs are aggregates.
+Exact frozen study inputs are distributed separately under source-specific data terms.
 """
 from pathlib import Path
 import argparse, itertools, json, hashlib, math
@@ -27,14 +27,30 @@ def greedy(c,w,B,criterion='ratio',fractional=False):
     return val
 def critical(a,w,q):
     return int(np.searchsorted(a,q*sum(w)-1e-8))
+FROZEN_SHA256={
+ 'expanded_pairwise_2025_2026.csv':'2301cc52fdd2e90f25e2bfdc4e74afdf96401e02788eff8429e360ed49993f60',
+ 'H2_primary190.csv':'db8033bad305eaedacf6e7a5a8db8064071df3d6be71ac212527f1c3f2b6efbb',
+ 'LBNL_4464.csv':'16c912b60b8f4c82f8d2588a363f1b6dc09398edc7ec3af4b7aafd8b8889582b'}
+def frozen_files(data):
+    f={}
+    for name,h in FROZEN_SHA256.items():
+        paths=list(data.rglob(name))
+        if len(paths)!=1: raise ValueError(f'Expected exactly one {name}; found {len(paths)}')
+        if hashlib.sha256(paths[0].read_bytes()).hexdigest()!=h: raise ValueError(f'SHA-256 mismatch: {name}')
+        f[name]=paths[0]
+    return f
+
 def extract(data):
-    f={name:next(data.rglob(name)) for name in ['expanded_pairwise_2025_2026.csv','H2_primary190.csv','LBNL_4464.csv']}
+    f=frozen_files(data)
     (out/'input_sha256.json').write_text(json.dumps({k:hashlib.sha256(v.read_bytes()).hexdigest() for k,v in f.items()},indent=2))
     x=pd.read_csv(f['expanded_pairwise_2025_2026.csv']); assert len(x)==461 and x.ID.is_unique
     def pack(d,ys,w,pre=None):
         t=d[ys+[w]].copy(); t.columns=['a','b','w']
         t['p']=np.nan if pre is None else d[pre]
         for col in ['a','b','p','w']: t[col]=pd.to_numeric(t[col],errors='coerce')
+        for col in ['a','b','p']:
+            v=t[col].dropna().to_numpy()
+            if not np.all(np.isfinite(v)) or np.any(v!=np.floor(v)): raise ValueError('Noninteger or nonfinite reported year')
         return t
     d={}
     for name,types in [('CCUS capture',['capture','full chain','ccu']),('CCUS storage',['storage','t&s','full chain'])]:

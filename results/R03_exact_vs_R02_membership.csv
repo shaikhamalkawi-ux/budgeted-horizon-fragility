@@ -1,0 +1,21 @@
+view,H,exact_possible95,R02_possible95,exact_necessary95,R02_necessary95
+CCUS capture,2028,76,76,1,1
+CCUS capture,2029,49,49,2,2
+CCUS capture,2030,111,111,4,4
+CCUS capture,2031,93,93,4,4
+CCUS capture,2032,62,62,5,5
+CCUS storage,2028,19,19,3,3
+CCUS storage,2029,12,12,3,3
+CCUS storage,2030,64,64,3,3
+CCUS storage,2031,28,28,3,3
+CCUS storage,2032,20,20,3,3
+Hydrogen,2025,112,112,4,4
+Hydrogen,2026,54,54,4,4
+Hydrogen,2027,14,14,4,4
+Hydrogen,2028,21,21,3,3
+Hydrogen,2029,19,19,4,4
+Grid queue,2028,3960,3960,0,0
+Grid queue,2029,4090,4090,0,0
+Grid queue,2030,4202,4202,0,0
+Grid queue,2031,4266,4266,0,0
+Grid queue,2032,4298,4298,0,0

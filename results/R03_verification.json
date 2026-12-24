@@ -1,0 +1,19 @@
+{
+  "synthetic_coupling_instances": 35,
+  "all_permutations_checked": 3697,
+  "pointwise_bounds_checks": 934,
+  "exact_area_identity_checks": 210,
+  "independent_certificate_checks": 7920,
+  "scale_invariance_checks": 210,
+  "benchmark_instances": 12,
+  "real_view_horizon_cases": 20,
+  "real_budget_cases": 60,
+  "real_area_identity_checks": 80,
+  "runtime_MILP_agreements": 12,
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "machine": "x86_64",
+  "processor": "",
+  "timing_scope": "median 3 runs; one unconstrained DP vs one MILP, all-record audit separately; arrays only memory lower bound; timings hardware-dependent"
+}

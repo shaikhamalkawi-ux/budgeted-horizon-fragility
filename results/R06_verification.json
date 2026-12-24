@@ -1,0 +1,12 @@
+{
+  "instances": 44,
+  "set_residual_comparisons": 2064,
+  "hitting_equivalence_checks": 2064,
+  "minimum_cardinality_brackets": 44,
+  "policy_path_checks": 788,
+  "witness_checks": 2064,
+  "empirical_view_horizon_cases": 20,
+  "policy_comparisons": 320,
+  "blocker_brackets": 40,
+  "certified_minima": 29
+}

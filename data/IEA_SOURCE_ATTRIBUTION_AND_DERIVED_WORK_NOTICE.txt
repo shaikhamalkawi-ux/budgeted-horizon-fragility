@@ -1,0 +1,13 @@
+IEA CCUS Projects Database — source acknowledgement and adaptation notice
+
+Attribution: International Energy Agency (IEA), CCUS Projects Database, editions 15 March 2024, 30 April 2025 and 27 March 2026, https://www.iea.org/data-and-statistics/data-product/ccus-projects-database, Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
+IEA required adaptation disclaimer:
+This is a work derived by the author team (Ghassan Malkawi, Ahmed Abdelaziz Elsayed, Noura Alnuaimi, Hani Abusharkh, Anas Lataifeh, Abdulwehab Ibrahim, and Akhtar Khalil) from IEA material and the author team (Ghassan Malkawi, Ahmed Abdelaziz Elsayed, Noura Alnuaimi, Hani Abusharkh, Anas Lataifeh, Abdulwehab Ibrahim, and Akhtar Khalil) is solely liable and responsible for this derived work. The derived work is not endorsed by the IEA or its Member countries in any manner.
+
+Changes made: Persistent-source-ID matching, release and native-status conditioning, coded field comparability, machine-readable cohort extraction, grouped and horizon summaries, provenance checks, and source-evidence interpretation by the manuscript authors.
+
+Only the author-generated derived tables, code and bibliographic/source references bundled in this archive are being distributed. Original archived IEA workbooks are NOT distributed. The source product lists CC BY 4.0; IEA's licence notice excludes third-party components and prohibits implying IEA endorsement. Users must apply the licensing terms to their own use of each source edition and each third-party component.
+
+Official rights notice: https://www.iea.org/terms/creative-commons-cc-licenses
+Data product: https://www.iea.org/data-and-statistics/data-product/ccus-projects-database

@@ -1,0 +1,41 @@
+view,H,n,B,severity_fraction,disjoint_witnesses,lower_bound,upper_bound,minimum_certified,upper_policy,residual_pct
+CCUS capture,2028,169,16,0.95,1,1,1.0,True,adaptive_REL,22.881935157944785
+CCUS capture,2028,169,16,0.8,1,2,4.0,False,adaptive_REL,19.90550057947758
+CCUS capture,2029,185,18,0.95,1,1,1.0,True,adaptive_REL,17.565980466426353
+CCUS capture,2029,185,18,0.8,1,1,1.0,True,adaptive_REL,17.565980466426353
+CCUS capture,2030,255,25,0.95,1,1,1.0,True,adaptive_REL,24.69039723895243
+CCUS capture,2030,255,25,0.8,1,2,2.0,True,adaptive_REL,21.670501454963794
+CCUS capture,2031,257,25,0.95,1,1,1.0,True,adaptive_REL,18.353657718570986
+CCUS capture,2031,257,25,0.8,1,2,2.0,True,adaptive_REL,15.63703196898351
+CCUS capture,2032,261,26,0.95,1,1,1.0,True,adaptive_REL,17.18765737753388
+CCUS capture,2032,261,26,0.8,1,2,2.0,True,adaptive_REL,14.563696678460843
+CCUS storage,2028,95,9,0.95,1,1,1.0,True,adaptive_REL,19.84375652755149
+CCUS storage,2028,95,9,0.8,1,2,3.0,False,adaptive_REL,16.71053181267494
+CCUS storage,2029,103,10,0.95,1,1,1.0,True,adaptive_REL,17.76397816271441
+CCUS storage,2029,103,10,0.8,1,2,3.0,False,adaptive_REL,14.132500514459334
+CCUS storage,2030,158,15,0.95,1,1,1.0,True,adaptive_REL,23.743721348511766
+CCUS storage,2030,158,15,0.8,1,2,2.0,True,adaptive_REL,21.001952139676693
+CCUS storage,2031,160,16,0.95,1,1,1.0,True,adaptive_REL,16.76623135212366
+CCUS storage,2031,160,16,0.8,1,2,2.0,True,adaptive_REL,14.287744978331467
+CCUS storage,2032,164,16,0.95,1,1,1.0,True,adaptive_REL,13.590846591330843
+CCUS storage,2032,164,16,0.8,1,2,2.0,True,adaptive_REL,11.576078696127052
+Hydrogen,2025,147,14,0.95,1,1,1.0,True,adaptive_REL,42.86743006606565
+Hydrogen,2025,147,14,0.8,1,1,1.0,True,adaptive_REL,42.86743006606565
+Hydrogen,2026,156,15,0.95,1,1,1.0,True,adaptive_REL,39.18808875995076
+Hydrogen,2026,156,15,0.8,1,1,1.0,True,adaptive_REL,39.18808875995076
+Hydrogen,2027,164,16,0.95,1,1,1.0,True,adaptive_REL,38.99610243715082
+Hydrogen,2027,164,16,0.8,1,1,1.0,True,adaptive_REL,38.99610243715082
+Hydrogen,2028,172,17,0.95,1,1,1.0,True,adaptive_REL,37.461087006530555
+Hydrogen,2028,172,17,0.8,1,1,1.0,True,adaptive_REL,37.461087006530555
+Hydrogen,2029,173,17,0.95,1,1,1.0,True,adaptive_REL,32.65161863677742
+Hydrogen,2029,173,17,0.8,1,1,1.0,True,adaptive_REL,32.65161863677742
+Grid queue,2028,3961,396,0.95,1,2,3.0,False,adaptive_REL,20.15121758299376
+Grid queue,2028,3961,396,0.8,1,2,,False,,
+Grid queue,2029,4091,409,0.95,1,2,2.0,True,adaptive_REL,18.05556496652567
+Grid queue,2029,4091,409,0.8,1,2,,False,,
+Grid queue,2030,4202,420,0.95,1,2,3.0,False,adaptive_REL,17.120667038449916
+Grid queue,2030,4202,420,0.8,1,2,,False,,
+Grid queue,2031,4267,426,0.95,1,2,3.0,False,adaptive_REL,15.610707158119993
+Grid queue,2031,4267,426,0.8,1,2,,False,,
+Grid queue,2032,4299,429,0.95,1,2,2.0,True,adaptive_REL,14.099612564255953
+Grid queue,2032,4299,429,0.8,1,2,,False,,

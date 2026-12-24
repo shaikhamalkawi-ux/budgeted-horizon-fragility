@@ -1,0 +1,10 @@
+{
+  "synthetic_cases": 150,
+  "synthetic_budget_checks": 5254,
+  "anchor_milp_agreements": 12,
+  "anchor_inverse_threshold_checks": 12,
+  "joint_milp_certificates": 5,
+  "view_horizon_budget_checks": 100,
+  "random_seed": 4620358,
+  "scope_note": "floating-point source capacities; exact integer combinatorics with tolerance"
+}

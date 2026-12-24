@@ -1,0 +1,7 @@
+{
+  "instances": 100,
+  "budgets": 1773,
+  "item_condition_checks": 20468,
+  "classification_checks": 81872,
+  "milp_conditional_checks": 20
+}

@@ -1,0 +1,12 @@
+{
+  "synthetic_instances": 40,
+  "stratified_permutations": 249,
+  "pointwise_extreme_checks": 762,
+  "split_bruteforce_checks": 1103,
+  "split_integral_checks": 160,
+  "split_pointwise_checks": 5275,
+  "empirical_horizon_cases": 20,
+  "empirical_pointwise_nesting_checks": 70398,
+  "empirical_strata_range_checks": 80,
+  "empirical_resolution_checks": 160
+}

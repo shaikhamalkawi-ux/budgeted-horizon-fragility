@@ -1,0 +1,17 @@
+{
+  "view": "Hydrogen",
+  "horizon": 2027,
+  "source_file": "H2_primary190.csv",
+  "source_data_row_1based": 106,
+  "weight_mwel_exact": "3463136832384177/1000000000000",
+  "baseline_year": 2025,
+  "crossing_cost": 3,
+  "B": 16,
+  "severity": "0.95",
+  "possible": true,
+  "necessary": true,
+  "V_pct": 50.85704908765201,
+  "excluded_pct": 38.99610243715082,
+  "REL_pp": 11.860946650501186,
+  "weight_baseline_fraction": "346313683238417700000/2156772901660494850529"
+}

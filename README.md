@@ -61,3 +61,11 @@ The new [held-out evidence application](https://shaikhamalkawi-ux.github.io/budg
     node docs/test-followup.js
 
 The source manifest pins the original EIA downloads. When an agency revision changes a hash, do not silently substitute; recover the archived version or make a separately identified replication. Full per-unit linkage and ranking audits are retained in the private research package; only aggregates and original code are published. No physical-delay, causal, reliability, emissions or policy-superiority inference is made from registry labels alone.
+
+R09 independent audit (optional second parser):
+
+    python build_followup_regex_r09.py --raw /path/to/eia --out private_followup_regex
+    python verify_r09_independent.py --data private_followup --other-parser private_followup_regex
+    python status_comparator_r09.py --data private_followup --out results
+
+The two extraction methods independently parse the source spreadsheet cells; they share the same declared linkage rules. The second audit independently re-sums Decimal capacity and set differences for all 91 primary policy rows, checks group conflicts, rank permutations and the annual publication guard. The complete aggregate policy metrics are also supplied in a compressed CSV (gunzip -c results/R09_policy_metrics.csv.gz). The construction-status comparator is explicitly exploratory and not tuned or part of the frozen primary protocol. See R09_verification.json and R09_independent_verification.json.

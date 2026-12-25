@@ -1,0 +1,69 @@
+{
+  "primary_records": 9061,
+  "baseline_GW": 751.5785,
+  "definite_GW": 339.6525,
+  "unknown_GW": 36.63439999999999,
+  "known_records": 8615,
+  "unknown_records": 446,
+  "unique_keys": 3401,
+  "primary_cases": 13,
+  "mature_cases": 8,
+  "group_conflicts": 40,
+  "cases_with_conflicts": 10,
+  "independent_budget_feasible": 1,
+  "group_budget_feasible": 0,
+  "monthly_both_known": 8606,
+  "monthly_agreement": 8529,
+  "ranking_counts": {
+    "BHF_ind": {
+      "win": 0,
+      "loss": 11,
+      "tie": 2,
+      "robust_win": 0,
+      "robust_loss": 8,
+      "range_pp": [
+        -10.101407552770777,
+        0.0
+      ]
+    },
+    "IHFI_ind": {
+      "win": 9,
+      "loss": 4,
+      "tie": 0,
+      "robust_win": 8,
+      "robust_loss": 4,
+      "range_pp": [
+        -6.164144759779652,
+        2.5255086241600346
+      ]
+    },
+    "BHF_group": {
+      "win": 0,
+      "loss": 11,
+      "tie": 2,
+      "robust_win": 0,
+      "robust_loss": 8,
+      "range_pp": [
+        -10.101407552770777,
+        0.0
+      ]
+    },
+    "IHFI_group": {
+      "win": 8,
+      "loss": 5,
+      "tie": 0,
+      "robust_win": 8,
+      "robust_loss": 4,
+      "range_pp": [
+        -6.219928875252771,
+        2.912589415662837
+      ]
+    }
+  },
+  "bootstrap_all_three_positive": 2,
+  "baseline_winners": {
+    "ratio": 10,
+    "size": 2,
+    "proximity": 1
+  }
+}

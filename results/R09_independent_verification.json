@@ -1,0 +1,10 @@
+{
+  "capacity_sum": 39,
+  "group_conflict_replay": 13,
+  "policy_capture_replay": 182,
+  "paired_delta_replay": 468,
+  "rank_permutation": 91,
+  "release_lag_checks": 21,
+  "independent_parser_byte_equal": 5,
+  "live_app_python_values": 4
+}

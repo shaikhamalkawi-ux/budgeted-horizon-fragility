@@ -1,0 +1,11 @@
+{
+  "partial_label_budget_checks": 2241,
+  "partial_assignment_checks": 834,
+  "synthetic_instances": 180,
+  "brute_group_configurations": 2915,
+  "curve_budget_equalities": 4482,
+  "paired_difference_bound_assertions": 6144,
+  "empirical_primary_cases": 13,
+  "policy_rows": 3584,
+  "cohort_rows": 57
+}

@@ -50,3 +50,14 @@ Run at repository root:
 For raw GEM extraction (optional, from the exact archived file; SHA-256 required):
     python build_gem_r08.py --raw /path/to/Global-Solar-Power-Tracker-February-2026.xlsx
 The experiment uses the checked-in factual projections, not a download of today's release. Full source attribution and selection counts remain in data/README.md and data/source_gem/GEM_projection_audit.json. All 120 group metrics and 200 CCUS admission metrics are in results/R08_*. Earlier outputs remain retained. No third-party raw workbooks are included.
+
+## R09 — held-out follow-up and partial identification
+The new [held-out evidence application](https://shaikhamalkawi-ux.github.io/budgeted-horizon-fragility/followup.html) compares capacity-, proximity-, ratio-, BHF- and IHFI-based review priorities at equal K. Historic monthly December 2018–2024 baselines are adjudicated against final annual EIA-860 generator records through 2025. December endpoint monthly reporting supplies a second registry-state check, not independent measurements. Exact bounds retain unresolved identities. The protocol and annual publication-lag guard are frozen; calibration uses only same-horizon mature cohorts. The common plant-shift assumption is audited against observed labels. A failure to outperform a simple baseline or an incompatible model is evidence, not a reason to drop a cohort.
+
+    python download_followup_r09.py --raw /path/to/eia
+    python build_followup_r09.py --raw /path/to/eia --out private_followup
+    python experiment_r09.py --data private_followup --out results
+    python make_app_r09.py
+    node docs/test-followup.js
+
+The source manifest pins the original EIA downloads. When an agency revision changes a hash, do not silently substitute; recover the archived version or make a separately identified replication. Full per-unit linkage and ranking audits are retained in the private research package; only aggregates and original code are published. No physical-delay, causal, reliability, emissions or policy-superiority inference is made from registry labels alone.

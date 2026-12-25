@@ -1,0 +1,12 @@
+{
+  "ercot_rows": 87452,
+  "ercot_unique_ids": 3003,
+  "ercot_snapshot_months": 85,
+  "ercot_fetched_at_min": "2026-07-18 00:56:03.613589+00:00",
+  "ercot_fetched_at_max": "2026-07-18 00:56:21.805805+00:00",
+  "lbnl_rows": 38201,
+  "lbnl_nonercot": 34444,
+  "lbnl_unique_valid": 37930,
+  "lbnl_eligible_single_resource": 29671,
+  "lbnl_2024_survivorship_matched": 587
+}

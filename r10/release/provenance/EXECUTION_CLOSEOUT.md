@@ -1,0 +1,9 @@
+# Plan execution closeout — R10
+- Frozen source & protocol: all 186 R09 internal manifest hash entries matched, original and new source byte hashes recorded. Protocol before new outcomes, after R09 results. No baseline experiments rerun.
+- New model comparison, stage/logistic/RF, group-disjoint sensitivity, training-only comparator choice, population label bounds, 16 plant bootstrap intervals: completed. Fixed K identical within case. Negative results retained.
+- Real independent-source activity evidence: seven EIA-923 files, archived EPA daily records, strict link checks, exact re-read against prior intake. Initial discrepancy came from comparing unwindowed raw records to the windowed intake; corrected the independent selection rule and documented scope. Actual independently confirmed COD dates remained unavailable; 446 unknown labels retained.
+- Ideal Q audit gain theorem and exact computation completed. Unequal deterministic-cost proof and finite enumeration. The pre-plan 300-case prototype (1,500 checks) is inherited, not counted as new; R10 actually ran 240 new instances / 1,200 additional checks.
+- ERCOT direct MIS access was blocked, normalized mirror only: 13 December-horizon projection-revision cases. LBNL 7 retrospective cases and matched 587 survivors. All proxy and survivor limitations retained.
+- Older source panels: IEA/H2/GEM six new structural contrasts; original CCUS 42-case adjudication is historical context, not new independent validation. Future IEA 2027 cohort cannot yet be assessed. No pooled cross-unit outcomes. Historic K remains fixed; no data-driven retuning or new K sensitivity because this release answers the locked comparison, not cutoff optimization.
+- Independent empirical arithmetic: 1,242 checks; this validates calculations, not independent physical outcomes.
+- Paper author roster inherited provisionally; no author confirmation or submission represented.

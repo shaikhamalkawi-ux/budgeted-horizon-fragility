@@ -1,0 +1,15 @@
+filename,bytes,sha256,source_url,note
+LBNL_Ix_Queue_Data_File_thru2025.xlsx,15571236,794582d3281c6a305e9615fcfec3fae9dc85be2165216d33760b677e976a08b6,https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx,Downloaded file bytes
+epa_crosswalk.zip,4061331,b5b34fa8cd177cc93da9b2cc7097cd30159c62a0e693b7dfdceda6529d309938,https://github.com/USEPA/camd-eia-crosswalk/archive/refs/heads/master.zip,Downloaded file bytes
+epa_eia_crosswalk.csv,2298091,acea4d8dbbfd133c1a4ec67f2831cbcbb0d48c13da72d0f47bea35c5618923ad,https://raw.githubusercontent.com/USEPA/camd-eia-crosswalk/master/epa_eia_crosswalk.csv,Downloaded file bytes
+epa_eia_crosswalk.xlsx,939461,42a2095675706955b0ba0786dcfa0e5ba88d51a37a56c33a1c90e063f319f83d,https://raw.githubusercontent.com/USEPA/camd-eia-crosswalk/master/epa_eia_crosswalk.xlsx,Downloaded file bytes
+catalyst_epa_eia_crosswalk_latest.csv,2325662,a331634ef9a1d79810ab95087cf641d8bca34ed20f84b36f414edca3d4d24bff,https://raw.githubusercontent.com/catalyst-cooperative/camd-eia-crosswalk-latest/main/epa_eia_crosswalk.csv,Downloaded file bytes
+EPA_CAMPD_Daily_State_Data_2018_2021.zip,39674248,6c95eeab5d7c6c6340ae6a6725f0a787a444c20f51cf849400a000f261e2e0ba,https://api.epa.gov/easey/bulk-files/ (member-level URLs in source_manifest.json),"Grouped gzip originals, per-member original checksums"
+EPA_CAMPD_Daily_State_Data_2022_2025.zip,30914553,6c63e357904cd50d238d01588337bff6140b5f0b2de2df88d0874f33e37542ed,https://api.epa.gov/easey/bulk-files/ (member-level URLs in source_manifest.json),"Grouped gzip originals, per-member original checksums"
+f923_2019.zip,21885522,c2fd692e7994dda8e7b04645c3cac4881c471003d417d8419da20ba015be7cce,https://www.eia.gov/electricity/data/eia923/archive/xls/f923_2019.zip,Downloaded file bytes
+f923_2020.zip,21465660,b8c6516cc0ae306abffc03a4af393de496d52b84b41347521f7acb184a4f7bf9,https://www.eia.gov/electricity/data/eia923/archive/xls/f923_2020.zip,Downloaded file bytes
+f923_2021.zip,22281584,9db69876593a669a0a02aa67ea3abaebf7dc0ea961424912c75156432851ccd8,https://www.eia.gov/electricity/data/eia923/archive/xls/f923_2021.zip,Downloaded file bytes
+f923_2022.zip,22871857,2f030b7da3802b9310ecd93ef98014890d3519e6d1db55e5a49173121e5e82e4,https://www.eia.gov/electricity/data/eia923/archive/xls/f923_2022.zip,Downloaded file bytes
+f923_2023.zip,22359936,f96326c003bcdc0534144718c96fa8c31f803190e92b936b97d210db27acc557,https://www.eia.gov/electricity/data/eia923/archive/xls/f923_2023.zip,Downloaded file bytes
+f923_2024.zip,22755334,272055f2d748f6486fc3076abd5a40ec736dbff45458bdb4c895761278c50f2b,https://www.eia.gov/electricity/data/eia923/archive/xls/f923_2024.zip,Downloaded file bytes
+f923_2025.zip,23340452,1bff7092a86f6678c069c986829da5a23104048fc1aafb65b0776e3c904284de,https://www.eia.gov/electricity/data/eia923/xls/f923_2025.zip,Downloaded file bytes

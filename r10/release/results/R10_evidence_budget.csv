@@ -1,0 +1,17 @@
+baseline,horizon,policy,ref,unknown_n,Q,width_MW,best_reduction_MW,size_reduction_MW,random_mean_reduction_MW,info_available_best,info_available_size
+2020,12,IHFI_ind,logistic,10,3,0,0,0,0,0,0
+2020,12,RF,logistic,10,3,0,0,0,0,0,0
+2021,12,IHFI_ind,logistic,18,5,0,0,0,0,0,0
+2021,12,RF,logistic,18,5,0,0,0,0,0,0
+2021,24,IHFI_ind,logistic,74,19,1462,1462,1462,404.721,0,0
+2021,24,RF,logistic,74,19,0,0,0,0,0,0
+2022,12,IHFI_ind,logistic,17,5,0,0,0,0,0,0
+2022,12,RF,logistic,17,5,0,0,0,0,0,0
+2022,24,IHFI_ind,logistic,56,14,381,381,381,99.25,0,0
+2022,24,RF,logistic,56,14,200,200,200,49,0,0
+2023,12,IHFI_ind,logistic,12,3,300,300,300,76.5,0,0
+2023,12,RF,logistic,12,3,300,300,300,72,0,0
+2023,24,IHFI_ind,logistic,50,13,574,574,394,131.38,0,0
+2023,24,RF,logistic,50,13,194,194,194,57.23,0,0
+2024,12,IHFI_ind,logistic,13,4,0,0,0,0,0,0
+2024,12,RF,logistic,13,4,0,0,0,0,0,0

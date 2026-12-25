@@ -1,0 +1,11 @@
+{
+  "passed": 1242,
+  "checks": {
+    "fixed_K_and_capture": 88,
+    "paired_interval": 880,
+    "audit_optimality": 16,
+    "activity_counts_and_MW": 195,
+    "external_capture": 63
+  },
+  "scope": "independent Decimal/set arithmetic on new private linkage and policy/external rows; not independent re-adjudication of commercial operation"
+}

@@ -69,3 +69,8 @@ R09 independent audit (optional second parser):
     python status_comparator_r09.py --data private_followup --out results
 
 The two extraction methods independently parse the source spreadsheet cells; they share the same declared linkage rules. The second audit independently re-sums Decimal capacity and set differences for all 91 primary policy rows, checks group conflicts, rank permutations and the annual publication guard. The complete aggregate policy metrics are also supplied in a compressed CSV (gunzip -c results/R09_policy_metrics.csv.gz). The construction-status comparator is explicitly exploratory and not tuned or part of the frozen primary protocol. See R09_verification.json and R09_independent_verification.json.
+
+## R10 — evidence-gated capacity review
+[New R10 interactive evidence review](https://shaikhamalkawi-ux.github.io/budgeted-horizon-fragility/evidence.html) and [research code, aggregate outcomes and protocol](r10/release/README.md). R09 is preserved. The extension measures ideal conditional evidence value separately from ex ante review; no claim of commercial-operation verification or universally superior performance. The private source archive is required to replay the new empirical analysis.
+
+    node docs/test-evidence.js

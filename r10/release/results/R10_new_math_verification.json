@@ -1,0 +1,14 @@
+{
+  "seed": 10121226,
+  "generated_instances": 240,
+  "checks": {
+    "knapsack_vs_enumeration": 240,
+    "signed_bounds_vs_exhaustive": 240,
+    "nested_feasible_bounds": 240,
+    "width_reduction": 240,
+    "joint_bounds_contained": 226,
+    "joint_infeasibility_detected": 14
+  },
+  "passed": 1200,
+  "scope": "synthetic exact enumeration, not empirical policy performance"
+}

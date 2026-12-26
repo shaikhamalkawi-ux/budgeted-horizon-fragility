@@ -35,5 +35,6 @@ python -m pip install -r requirements.txt
 python code/test_decision_certification.py
 python code/run_r12.py --r11 /authorized/path/to/frozen/R11 --out ./replay
 ```
+To regenerate pooled summaries from the authorized replay, run `python code/summarize_r12.py --results ./replay --aggregate-private`. To redraw the public benchmark figure from the public grouped summaries without private data, install matplotlib and run `python code/summarize_r12.py --results results --figure certification.pdf`.
 The empirical replay needs the authorized private R11 linked outcome and policy selection ledgers and frozen model contrasts. Obtain from the research team under source restrictions; neither linked rows nor licensed third-party archives are published. Synthetic exhaustive verification runs independently of those files. Run `node code/test_app_node.js ../docs/certification.html` from this release directory in the repository (or use the appropriate path to the app). 
 Original code and our aggregate outputs are released under the repository CC0 terms; third-party source licenses and attribution are unaffected. See [R11 evidence gates](../r11/release/REPRODUCIBILITY_NOTES.md). No original third-party workbooks, private identifiers or submission manuscript are published.

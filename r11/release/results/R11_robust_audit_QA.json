@@ -1,0 +1,14 @@
+{
+  "synthetic_instances": 180,
+  "independent_checks": 900,
+  "scenario_rows": 2640,
+  "fixed_unordered_pairs": 440,
+  "nonzero_pairs": 230,
+  "costs": {
+    "missing_key": 3,
+    "actual_at_or_before_baseline": 2,
+    "technology_conflict": 4
+  },
+  "empirical_label_changes": 0,
+  "notes": "Scenario costs and failure caps are hypothetical; no measured costs or successful new evidence claims."
+}

@@ -1,0 +1,56 @@
+{
+  "name": "Environmental inspection",
+  "unit": "weighted exceedance points",
+  "offset": -2,
+  "event": "Threshold exceedance confirmed",
+  "synthetic": true,
+  "records": [
+    {
+      "id": "1",
+      "coefficient": 11,
+      "cost": 3,
+      "probability": 0.65,
+      "label": "?",
+      "truth": 1
+    },
+    {
+      "id": "2",
+      "coefficient": -10,
+      "cost": 3,
+      "probability": 0.55,
+      "label": "?",
+      "truth": 1
+    },
+    {
+      "id": "3",
+      "coefficient": 9,
+      "cost": 2,
+      "probability": 0.7,
+      "label": "?",
+      "truth": 1
+    },
+    {
+      "id": "4",
+      "coefficient": -4,
+      "cost": 2,
+      "probability": 0.3,
+      "label": "?",
+      "truth": 0
+    },
+    {
+      "id": "5",
+      "coefficient": 5,
+      "cost": 4,
+      "probability": 0.5,
+      "label": "U"
+    },
+    {
+      "id": "6",
+      "coefficient": -3,
+      "cost": 1,
+      "probability": 0.6,
+      "label": 0,
+      "truth": 0
+    }
+  ]
+}

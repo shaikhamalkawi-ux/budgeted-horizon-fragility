@@ -1,0 +1,49 @@
+{
+  "name": "Procurement compliance audit",
+  "unit": "risk points",
+  "offset": 0,
+  "event": "Noncompliance confirmed",
+  "synthetic": true,
+  "records": [
+    {
+      "id": "1",
+      "coefficient": 9,
+      "cost": 2,
+      "probability": 0.65,
+      "label": "?",
+      "truth": 1
+    },
+    {
+      "id": "2",
+      "coefficient": -9,
+      "cost": 2,
+      "probability": 0.65,
+      "label": "?",
+      "truth": 1
+    },
+    {
+      "id": "3",
+      "coefficient": 4,
+      "cost": 1,
+      "probability": 0.4,
+      "label": "?",
+      "truth": 0
+    },
+    {
+      "id": "4",
+      "coefficient": -4,
+      "cost": 1,
+      "probability": 0.4,
+      "label": "?",
+      "truth": 0
+    },
+    {
+      "id": "5",
+      "coefficient": 0,
+      "cost": 1,
+      "probability": 0.5,
+      "label": "?",
+      "truth": 1
+    }
+  ]
+}

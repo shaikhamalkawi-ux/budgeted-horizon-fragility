@@ -1,4 +1,6 @@
 # Cost-to-Certainty — Decision Certification Benchmark (R12)
+
+**Public reproducibility update (v0.13.0):** the exact frozen numerical R12 benchmark can now be reproduced without the private linked source archive. See [public toolkit and replay instructions](../ctc-v0.13.0/README.md), [public numerical fixture](../ctc-v0.13.0/data/eia_r12/README.md) and [archived R12 calculator](https://shaikhamalkawi-ux.github.io/budgeted-horizon-fragility/certification-r12.html). The original below describes the historical private path; source linkage/model refitting still needs its inputs. All ten downstream files matched byte-for-byte.
 Research software for fixed additive comparisons with binary outcomes and incomplete outcome evidence. Companion to the conference manuscript *Cost-to-Certainty: Failure-Robust Decision Certification for Energy Capacity Planning* (author-review manuscript, not represented as published).
  
 **Live calculator:** https://shaikhamalkawi-ux.github.io/budgeted-horizon-fragility/certification.html  

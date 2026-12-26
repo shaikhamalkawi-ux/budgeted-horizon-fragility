@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "synthetic_presets": 6,
+  "historical_filter_rows": 7,
+  "exhaustive_browser_batch_cases": 3300,
+  "interactive_checks": "zero boundary, exact tie, failure cost, current certificate, custom precision, six presets, export, invalid input"
+}

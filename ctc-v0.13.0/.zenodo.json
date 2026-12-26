@@ -1,0 +1,10 @@
+{
+  "title": "Cost-to-Certainty: Failure-Robust Decision Certification Toolkit",
+  "version": "0.13.0",
+  "upload_type": "software",
+  "description": "Exact fixed additive binary decision certificates, robust audit-width plans under capped inconclusive attempts, six synthetic cross-domain examples, a browser calculator, and the public EIA-derived numerical fixture reproducing the complete R12 decision-certification experiment. No raw linked identities or restricted third-party files.",
+  "creators": [{"name":"Malkawi, Ghassan","orcid":"0000-0002-5320-7561","affiliation":"Higher Colleges of Technology, United Arab Emirates"}],
+  "license": "cc-zero",
+  "access_right": "open",
+  "keywords": ["decision certification","partial identification","robust optimization","active evaluation","reproducible benchmark","cost-to-certainty"]
+}

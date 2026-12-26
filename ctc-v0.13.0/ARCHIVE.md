@@ -1,0 +1,2 @@
+# Archive this release
+The directory ctc-v0.13.0 is a distinct versioned software artifact. Its SHA256SUMS pins every distributed file. Archive only this public package (not the original research archive) as software in Zenodo or through a properly connected repository release. Use the metadata in .zenodo.json and the exact repository commit. The software's persistent identifier must be verified from the actual archival service before adding it to CITATION.cff, the live application or a manuscript. No DOI is invented or reserved by this file.

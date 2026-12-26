@@ -1,0 +1,5 @@
+mode,fraction,n,initial_cert,eligible,oracle_full_cert,degenerate
+MW_weighted,0.1,4400,1698,2512,3850,255
+MW_weighted,0.25,4400,367,3861,3850,175
+uniform,0.1,4400,2760,1448,3850,390
+uniform,0.25,4400,1658,2552,3850,233

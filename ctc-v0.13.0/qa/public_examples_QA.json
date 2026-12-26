@@ -1,0 +1,169 @@
+{
+  "synthetic_examples": 6,
+  "checks": 630,
+  "status": "PASS",
+  "results": [
+    {
+      "case": "energy",
+      "failures": 0,
+      "initial_interval": [
+        -50,
+        60
+      ],
+      "hindsight_min_cost": 5
+    },
+    {
+      "case": "energy",
+      "failures": 1,
+      "initial_interval": [
+        -50,
+        60
+      ],
+      "hindsight_min_cost": null
+    },
+    {
+      "case": "energy",
+      "failures": 2,
+      "initial_interval": [
+        -50,
+        60
+      ],
+      "hindsight_min_cost": null
+    },
+    {
+      "case": "environmental_inspection",
+      "failures": 0,
+      "initial_interval": [
+        -16,
+        23
+      ],
+      "hindsight_min_cost": 5
+    },
+    {
+      "case": "environmental_inspection",
+      "failures": 1,
+      "initial_interval": [
+        -16,
+        23
+      ],
+      "hindsight_min_cost": null
+    },
+    {
+      "case": "environmental_inspection",
+      "failures": 2,
+      "initial_interval": [
+        -16,
+        23
+      ],
+      "hindsight_min_cost": null
+    },
+    {
+      "case": "ml_evaluation",
+      "failures": 0,
+      "initial_interval": [
+        -20,
+        23
+      ],
+      "hindsight_min_cost": 6
+    },
+    {
+      "case": "ml_evaluation",
+      "failures": 1,
+      "initial_interval": [
+        -20,
+        23
+      ],
+      "hindsight_min_cost": 11
+    },
+    {
+      "case": "ml_evaluation",
+      "failures": 2,
+      "initial_interval": [
+        -20,
+        23
+      ],
+      "hindsight_min_cost": null
+    },
+    {
+      "case": "procurement",
+      "failures": 0,
+      "initial_interval": [
+        -13,
+        13
+      ],
+      "hindsight_min_cost": null
+    },
+    {
+      "case": "procurement",
+      "failures": 1,
+      "initial_interval": [
+        -13,
+        13
+      ],
+      "hindsight_min_cost": null
+    },
+    {
+      "case": "procurement",
+      "failures": 2,
+      "initial_interval": [
+        -13,
+        13
+      ],
+      "hindsight_min_cost": null
+    },
+    {
+      "case": "quality_control",
+      "failures": 0,
+      "initial_interval": [
+        -20,
+        22
+      ],
+      "hindsight_min_cost": 5
+    },
+    {
+      "case": "quality_control",
+      "failures": 1,
+      "initial_interval": [
+        -20,
+        22
+      ],
+      "hindsight_min_cost": 10
+    },
+    {
+      "case": "quality_control",
+      "failures": 2,
+      "initial_interval": [
+        -20,
+        22
+      ],
+      "hindsight_min_cost": null
+    },
+    {
+      "case": "service_delivery",
+      "failures": 0,
+      "initial_interval": [
+        -24,
+        17
+      ],
+      "hindsight_min_cost": 7
+    },
+    {
+      "case": "service_delivery",
+      "failures": 1,
+      "initial_interval": [
+        -24,
+        17
+      ],
+      "hindsight_min_cost": null
+    },
+    {
+      "case": "service_delivery",
+      "failures": 2,
+      "initial_interval": [
+        -24,
+        17
+      ],
+      "hindsight_min_cost": null
+    }
+  ]
+}

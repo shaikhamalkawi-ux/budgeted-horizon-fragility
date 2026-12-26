@@ -74,3 +74,9 @@ The two extraction methods independently parse the source spreadsheet cells; the
 [New R10 interactive evidence review](https://shaikhamalkawi-ux.github.io/budgeted-horizon-fragility/evidence.html) and [research code, aggregate outcomes and protocol](r10/release/README.md). R09 is preserved. The extension measures ideal conditional evidence value separately from ex ante review; no claim of commercial-operation verification or universally superior performance. The private source archive is required to replay the new empirical analysis.
 
     node docs/test-evidence.js
+
+
+## Cost-to-Certainty v0.13.0 — independent public replay and cross-domain toolkit
+[**Live decision-certification calculator**](https://shaikhamalkawi-ux.github.io/budgeted-horizon-fragility/certification.html) · [Code, citation, examples and reproduction](ctc-v0.13.0/README.md) · [Public replay fixture](ctc-v0.13.0/data/eia_r12/README.md).
+
+The complete R12 decision-certification replay now runs from a public, de-keyed EIA-derived numerical fixture; all 10 outputs were reproduced byte-for-byte, including 560,142 prefix and batch rows. No raw linked identities or restricted source data are released. Six synthetic domain examples and a failure-robust batch planner extend usability; no new manuscript experiment or claim. The archived R12 calculator is [here](https://shaikhamalkawi-ux.github.io/budgeted-horizon-fragility/certification-r12.html). Cite the versioned software via [CITATION.cff](ctc-v0.13.0/CITATION.cff); archive metadata and checksums are included. A DOI is not claimed until an actual archive registers it.

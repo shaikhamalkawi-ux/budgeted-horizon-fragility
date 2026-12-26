@@ -1,0 +1,73 @@
+{
+  "status": "PASS",
+  "public_replay_matches_original_R12": true,
+  "byte_identical_files": 10,
+  "checked_files": [
+    {
+      "file": "R12_QA.json",
+      "byte_identical": true,
+      "sha256": "25bebe4be392be446257157e307b6b8b649b067219e0527acecd3a5bd8fc0017",
+      "rows": null
+    },
+    {
+      "file": "R12_batch_certification.csv",
+      "byte_identical": true,
+      "sha256": "48f53010bae9354c41036ccdb32789cad219240c0362923550f7646f4acdc23b",
+      "rows": 144
+    },
+    {
+      "file": "R12_batch_private.csv",
+      "byte_identical": true,
+      "sha256": "2eb5d85ceefe025e8a30bb9bac4429421ffe6b210930671231a3f222298ce191",
+      "rows": 373428
+    },
+    {
+      "file": "R12_cost_to_certainty.csv",
+      "byte_identical": true,
+      "sha256": "e46cfda9160b6a3dd414bf0278008fcf804cc402200fbf7910a20083600cbd3e",
+      "rows": 72
+    },
+    {
+      "file": "R12_initial_private.csv",
+      "byte_identical": true,
+      "sha256": "d001fc7159120041fc0d4982ab6d9241fdb2bd6bef45c9e51f675ce221cfa822",
+      "rows": 17600
+    },
+    {
+      "file": "R12_mask_summary.csv",
+      "byte_identical": true,
+      "sha256": "ed1e621c406c04f9ba814ed23ddd420f8e2f7589f350bc23c18143bebf330c84",
+      "rows": 4
+    },
+    {
+      "file": "R12_paired_oracle_gap.csv",
+      "byte_identical": true,
+      "sha256": "ece25cd076c7cb0f1e2eb857ed5a1b96782aee039daa9ba0dde120666a974211",
+      "rows": 15
+    },
+    {
+      "file": "R12_pooled_batch.csv",
+      "byte_identical": true,
+      "sha256": "0cde9468bbf9afe1175c3c7142f8ebe5ada08ee9a98d080ff5503d2a4eeb5592",
+      "rows": 36
+    },
+    {
+      "file": "R12_pooled_prefix.csv",
+      "byte_identical": true,
+      "sha256": "c03b9e7f58a7dd8ea9e14462eb8dedd6158974a7d5584cef0fe02792411f0101",
+      "rows": 18
+    },
+    {
+      "file": "R12_prefix_private.csv",
+      "byte_identical": true,
+      "sha256": "56c71e1fabbe9d428260f84c2a4f00b534707d37cf562d3cd1f673346bb6faca",
+      "rows": 186714
+    }
+  ],
+  "scenario_rows": 17600,
+  "prefix_rows": 186714,
+  "batch_rows": 373428,
+  "source_contrast_checks": 440,
+  "certificate_and_source_checks": 359550,
+  "false_certificates": 0
+}

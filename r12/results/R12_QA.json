@@ -1,0 +1,13 @@
+{
+  "cohorts": 8,
+  "unordered_pairs": 440,
+  "mask_pair_scenarios": 17600,
+  "eligible_initially_uncertified": 10373,
+  "prefix_rows": 186714,
+  "batch_rows": 373428,
+  "source_contrast_checks": 440,
+  "certificate_and_source_checks": 359550,
+  "false_certificates": 0,
+  "original_missing_relabelled": 0,
+  "seed": 13112
+}

@@ -1,0 +1,3 @@
+# Failure-robust evidence audit (R11)
+New exact failure-capped audit optimization, computed from frozen R10 policy sets and EIA unresolved-outcome ledger. 440 unordered contrasts in eight mature cases; 2,640 cost/failure scenario rows. Scenario costs are hypothetical, not measured effort. No new COD labels.
+Run code/run_r11_robust_audit.py in the release layout, with the original R10 private ledgers under private/ and original R10 model contrasts under results/. Direct input access is restricted; no private identifiers or raw workbooks are published. New code uses Python/pandas; results/ contains the aggregate scenario sensitivity. See docs/robust.html for the interactive comparison. Prior R10 materials remain intact.

@@ -3,6 +3,7 @@
 **Public reproducibility update (v0.13.0):** the exact frozen numerical R12 benchmark can now be reproduced without the private linked source archive. See [public toolkit and replay instructions](../ctc-v0.13.0/README.md), [public numerical fixture](../ctc-v0.13.0/data/eia_r12/README.md) and [archived R12 calculator](https://shaikhamalkawi-ux.github.io/budgeted-horizon-fragility/certification-r12.html). The original below describes the historical private path; source linkage/model refitting still needs its inputs. All ten downstream files matched byte-for-byte.
 Research software for fixed additive comparisons with binary outcomes and incomplete outcome evidence. Companion to the conference manuscript *Cost-to-Certainty: Failure-Robust Decision Certification for Energy Capacity Planning* (author-review manuscript, not represented as published).
  
+**Worked examples:** [Two real historical cases and step-by-step guide](../docs/R12_REAL_EXAMPLES.md). The examples replay existing aggregate results and distinguish recorded bounds from hypothetical practice; no new outcome evidence.  
 **Live calculator:** https://shaikhamalkawi-ux.github.io/budgeted-horizon-fragility/certification.html  
 **Previous width-audit calculator:** https://shaikhamalkawi-ux.github.io/budgeted-horizon-fragility/robust.html  
 **Cite this software** using [CITATION.cff](CITATION.cff). The previous research and software remain in R11 and earlier releases.

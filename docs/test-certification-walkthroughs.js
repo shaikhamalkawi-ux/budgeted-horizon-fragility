@@ -17,7 +17,7 @@ for(const c of records){
   for(const s of c.scenarios){const r=ledger.find(r=>r.baseline==='2023'&&r.horizon==='24'&&r.policy===c.a&&r.ref===c.b&&Number(r.budget_units)===s.budget&&Number(r.failures)===s.f);assert.ok(r);assert.deepEqual([s.optimal,s.coefficient,s.capacity,s.perfect,s.attempts,s.cost],[i10(r.opt_MW),i10(r.coefficient_per_cost_MW),i10(r.size_per_cost_MW),i10(r.perfect_success_plan_MW),Number(r.selected_n),Number(r.selected_cost)]);reconciled++}
 }
 class El{constructor(){this.textContent='';this.value='';this.children=[];this.disabled=false}append(...x){this.children.push(...x)}replaceChildren(...x){this.children=x}setAttribute(){}click(){if(this.onclick)this.onclick()}scrollIntoView(){}}
-const els={};for(const id of [...html.matchAll(/id="([^"]+)"/g)].map(x=>x[1]))els[id]=new El();for(const k of ['examples','data','historical-cases'])els[k].textContent=get(k);
+const els={};for(const id of [...html.matchAll(/id="([^"]+)"/g)].map(x=>x[1]))els[id]=new El();for(const k of ['examples','data','historical-cases','certification-example-data'])els[k].textContent=get(k);
 for(const [k,v] of Object.entries({preset:'energy',priority:'coefficient',maskmode:'uniform',maskfrac:'0.1',failure:'1',budget:'25',planbudget:'8',planfail:'1',realcase:'width',realbudget:'15',realfail:'1'}))els[k].value=v;
 let blob=null;const ctx={document:{getElementById:id=>els[id],createElement:()=>new El()},console,Blob:class{constructor(x){blob=x.join('')}},URL:{createObjectURL:()=> 'blob:test',revokeObjectURL(){}},setTimeout:fn=>fn()};vm.createContext(ctx);for(const m of html.matchAll(/<script>\s*([\s\S]*?)<\/script>/g))vm.runInContext(m[1],ctx);
 const val=id=>els[id].textContent,mw=n=>(n/10).toLocaleString('en-US',{minimumFractionDigits:1,maximumFractionDigits:1});
@@ -31,3 +31,4 @@ let filters=0;for(const c of records){els.realcase.value=c.key;els.realcase.onch
   els.preset.value='energy';els.demo.click();els.export.click();assert.equal(JSON.parse(blob).walkthrough_context,null);
 }
 console.log(JSON.stringify({status:'PASS',historical_cases:records.length,source_scenario_rows_reconciled:reconciled,interactive_filter_checks:filters,observed_bounds_unavailable:true,training_and_export_provenance:true,synthetic_resets_context:true},null,2));
+
